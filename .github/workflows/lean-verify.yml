@@ -1,0 +1,30 @@
+name: Lean 4.37.1 Kernel Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan & Lean 4.37.1
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.37.1
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Audit zero sorry and zero custom axioms in source
+        run: |
+          ! grep -rnE '(^|[^`])\bsorry\b' AeternaM04V7.lean AeternaM04V7/
+          ! grep -rnE '^\s*axiom\s+' AeternaM04V7.lean AeternaM04V7/
+
+      - name: Build and verify all 19 symbolic theorems (lake build)
+        run: |
+          lean --version
+          lake build 2>&1 | tee build_audit.log
+          ! grep -i "sorryAx" build_audit.log

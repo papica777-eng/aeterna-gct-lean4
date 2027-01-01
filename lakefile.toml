@@ -1,0 +1,6 @@
+name = "AeternaM04V7"
+version = "0.7.0"
+defaultTargets = ["AeternaM04V7"]
+
+[[lean_lib]]
+name = "AeternaM04V7"

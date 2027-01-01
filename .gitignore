@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+*.c
+*.o
+ZENODO_DEPOSIT_RECEIPT_V7.json
