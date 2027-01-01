@@ -1,10 +1,12 @@
 # AETERNA M04 v7.0 — Machine-Checked Symbolic Lean 4.37.1 Proofs in Geometric Complexity Theory
 
-[![Lean 4.37.1 Kernel Verification](https://github.com/papica777-eng/aeterna-gct-lean4/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/papica777-eng/aeterna-gct-lean4/actions/workflows/lean-verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25862606.svg)](https://doi.org/10.5281/zenodo.25862606)
+[![Lean 4.37.1](https://img.shields.io/badge/Lean-4.37.1%20Core-2B6CB0.svg)](https://github.com/leanprover/lean4/releases/tag/v4.37.1)
+[![Theorems](https://img.shields.io/badge/Symbolic%20Theorems-19%20Verified%20%7C%200%20sorry-16A34A.svg)](#2-what-is-unconditionally-proved-19-symbolic-theorems)
 
 **Author:** Dimitar Stavrev Prodromov ([ORCID: 0009-0004-8070-1348](https://orcid.org/0009-0004-8070-1348))  
 **Affiliation:** AETERNA Technologies EOOD (UIC/EIK: `209090912` · EC PIC: `865986222` · Pomorie, Bulgaria)  
-**CERN Zenodo Concept DOI:** [10.5281/zenodo.22703194](https://doi.org/10.5281/zenodo.22703194)  
+**CERN Zenodo v7.0 DOI:** [10.5281/zenodo.25862606](https://doi.org/10.5281/zenodo.25862606) · **Concept DOI:** [10.5281/zenodo.22703194](https://doi.org/10.5281/zenodo.22703194)  
 **Toolchain:** Pure Lean `4.37.1` Core (`leanprover/lean4:v4.37.1`) — **zero external dependencies, zero `sorry`, zero custom axioms**
 
 ---
